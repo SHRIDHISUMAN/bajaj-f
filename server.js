@@ -16,27 +16,18 @@ app.get("/", (req,res)=>{
 });
 
 app.post("/bfhl", (req, res) => {
-
-    const data = req.body.data;
-
-    if (!Array.isArray(data)) {
-        return res.status(400).json({
-            error: "data must be an array"
-        });
-    }
-
-    const user = {
-        user_id: "shridhisuman_28032006",
-        email: "shridhi1485.be23@chitkarauniversity.edu.in",
-        roll: "2311981485"
+ const data = req.body.data;
+if (!Array.isArray(data)) {
+return res.status(400).json({      error: "data must be an array" });
+}
+const user = {
+user_id: "shridhisuman_28032006",
+email: "shridhi1485.be23@chitkarauniversity.edu.in",
+ roll: "2311981485"
     };
-
-    const result = processGraph(data, user);
-
-    res.json(result);
-
+const result = processGraph(data, user);
+res.json(result);
 });
-
 app.listen(PORT,()=>{
     console.log(`Server Started on ${PORT}`);
 });

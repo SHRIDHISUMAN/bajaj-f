@@ -1,41 +1,24 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BFHL Hierarchy Builder</title>
-
+    <title>Hierarchy Builder</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
 <div class="container">
-
 <h1>BFHL Hierarchy Builder</h1>
-
-<p>
-Enter edges separated by commas or new lines.
-</p>
-
-<textarea id="input" placeholder="Example:
-
-A->B
+<p>Enter edges separated by commas or new lines.</p>
+<textarea id="input" placeholder="Example:A->B
 A->C
-B->D
+B->D 
 "></textarea>
-
-<button onclick="submitData()">
-Submit
-</button>
+<button onclick="submitData()">Submit</button>
 
 <h2>Response</h2>
-
-<pre id="output"></pre>
-
+<div id="response"></div>
 </div>
-
 <script src="script.js"></script>
-
 </body>
 </html>
